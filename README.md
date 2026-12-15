@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg"><img src="hero-light.svg" width="100%" alt="Kalpan Kaneriya"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg?v=2"><img src="hero-light.svg?v=2" width="100%" alt="Kalpan Kaneriya"></picture>
 
 ## Hi, I'm Kalpan
 
