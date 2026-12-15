@@ -1,207 +1,60 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg"><img src="hero-light.svg" width="100%" alt="Kalpan Kaneriya"></picture>
 
-<a href="https://kalpankaneriya.netlify.app">
-<img src="https://res.cloudinary.com/dxdrzit6x/image/upload/v1777467302/ChatGPT_Image_Apr_23_2026_03_38_21_PM_qwnewe.png" width="100%" alt="banner" />
-</a>
+## Hi, I'm Kalpan
 
+I'm a software engineer and third-year computer science student from Gujarat, India. I build AI agents, machine learning models, and web and mobile apps. I like taking an idea all the way, from a rough sketch to something people use every day.
 
-<br/>
+<p align="center">
+<a href="https://kalpankaneriya.in"><picture><source media="(prefers-color-scheme: dark)" srcset="key-portfolio-dark.svg"><img src="key-portfolio-light.svg" width="150" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/3kz"><picture><source media="(prefers-color-scheme: dark)" srcset="key-linkedin-dark.svg"><img src="key-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+<a href="https://leetcode.com/u/3kz"><picture><source media="(prefers-color-scheme: dark)" srcset="key-leetcode-dark.svg"><img src="key-leetcode-light.svg" width="150" alt="LeetCode"></picture></a>
+<a href="https://drive.google.com/file/d/1n-VuI_apXRSqF1KR-XxWryoyRHIvji9B/view"><picture><source media="(prefers-color-scheme: dark)" srcset="key-resume-dark.svg"><img src="key-resume-light.svg" width="150" alt="Resume"></picture></a>
+<a href="mailto:kalpankaneriya@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="key-email-dark.svg"><img src="key-email-light.svg" width="150" alt="Email"></picture></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/3KZ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kalpankaneriya.netlify.app)
-<a href="https://drive.google.com/file/d/1n-VuI_apXRSqF1KR-XxWryoyRHIvji9B/view?usp=drive_link" download>
-<img src="https://img.shields.io/badge/Resume-1E90FF?style=for-the-badge&logo=files&logoColor=white" />
-</a>
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@3kverse)
-[![LeetCode](https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/3kz)
+## Experience
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="experience-dark.svg"><img src="experience-light.svg" width="100%" alt="Three rising platforms: Eduztrik in 2025, AryanVeda from February to May 2026, and AlgoArchitech from August to December 2026"></picture>
 
----
+**[AlgoArchitech](https://www.algoarchitech.com/)**, Finharbour Fintech. An algo-trading platform for Indian markets.
+- Helped rebuild it from a basic v1 into v2, with reusable Next.js components and a new interface
+- Wrote Django REST APIs on PostgreSQL for the platform's core features
 
-<table align="center">
-<tr>
-<td width="50%">
+**[AryanVeda DMS](https://github.com/Kalpan2007/Aryanveda-Readme)**. A distribution platform for **12K+ users**, with **5K+ active every day**.
+- Designed 140+ REST APIs across 15 modules, with 11 user roles and access limited by territory
+- Built order and inventory flows where every change can be traced in a ledger
+- Added WhatsApp and email alerts and GPS geofencing, and load-tested the APIs with k6
 
-```
- ╔═══════════════════════════════════════╗
- ║  $ who am i                           ║
- ║                                       ║
- ║  Kalpan Kaneriya                      ║
- ║  Full Stack + AI Engineer             ║
- ║  Crafting Intelligent Systems         ║
- ║                                       ║
- ║  $ cat wins.log                       ║
- ║  > GDGC Hackathon Winner              ║
- ║  > 480+ DSA Problems Cracked          ║
- ║  > 4 Production Systems Shipped       ║
- ║  > AI + Full Stack = My Playground    ║
- ║                                       ║
- ║  $ _                                  ║
- ╚═══════════════════════════════════════╝
-```
-
-</td>
-<td width="50%">
-
-### `skills.json`
-
-```json
-{
-  "languages"  : ["TypeScript", "JavaScript", "Python", "C++"],
-  "frontend"   : ["React", "Next.js", "Tailwind CSS"],
-  "backend"    : ["Node.js", "Express", "NestJS", "FastAPI"],
-  "ai_ml"      : ["scikit-learn", "HuggingFace", "LLMs", "RAG"],
-  "database"   : ["PostgreSQL", "MongoDB", "Redis", "Prisma", "Supabase"],
-  "devops"     : ["Docker", "AWS", "Kubernetes", "GitHub Actions", "Vercel"],
-  "core"       : ["DSA", "System Design", "OOP", "DBMS", "OS"]
-}
-```
-
-</td>
-</tr>
-</table>
-
----
+**Eduztrik**. An early-stage startup.
+- Designed user flows, wireframes and prototypes, and helped with the early front end ([certificate](https://res.cloudinary.com/dxdrzit6x/image/upload/v1765870137/Kalpan-Kaneriya-Eduztrik-Certificate_pages-to-jpg-0001_xrx3y7.jpg), [recommendation](https://res.cloudinary.com/dxdrzit6x/image/upload/v1765870136/Kalpan-Kaneria-Eduztrik-LOR_pages-to-jpg-0001_xfk6uh.jpg))
 
 ## LeetCode
 
-<div align="center">
-
-<a href="https://leetcode.com/u/3kz">
-<img src="https://leetcard.jacoblin.cool/3kz?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" width="70%" style="max-width: 680px;" />
-</a>
-
-![Problems](https://img.shields.io/badge/480%2B_Problems-F89F1B?style=for-the-badge&logo=leetcode&logoColor=black)
-![Streak](https://img.shields.io/badge/Daily_Consistency-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black)
-![Goal](https://img.shields.io/badge/Goal_Top_1%25-FB7185?style=for-the-badge)
-
-<a href="https://github.com/Kalpan2007/dsa-2026">
-<img src="https://img.shields.io/badge/DSA_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
+<a href="https://leetcode.com/u/3kz"><picture><source media="(prefers-color-scheme: dark)" srcset="leetcode-dark.svg"><img src="leetcode-light.svg" width="100%" alt="LeetCode Knight. 1900+ contest rating and 480+ problems solved"></picture></a>
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/Kalpan2007/Zelosify_Assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="agent-dark.svg"><img src="agent-light.svg" width="410" alt="Resume Agent: an AI agent that reads resumes and scores them with its own tools"></picture></a>
+<a href="https://github.com/Kalpan2007/Banao_Tech_Assessment"><picture><source media="(prefers-color-scheme: dark)" srcset="fraud-dark.svg"><img src="fraud-light.svg" width="410" alt="Fraud Check: a machine learning model that flags risky warranty claims before payout"></picture></a>
+<a href="https://finailytics.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="finailytics-dark.svg"><img src="finailytics-light.svg" width="410" alt="FinAIlytics: photograph a receipt and Gemini fills in the expense"></picture></a>
+<a href="https://youtu.be/QFKmyBJX93Y"><picture><source media="(prefers-color-scheme: dark)" srcset="nyayasankalan-dark.svg"><img src="nyayasankalan-light.svg" width="410" alt="NyayaSankalan: a police case, from FIR to judgment, through 16 tracked states"></picture></a>
+<a href="https://habitecho.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="habitecho-dark.svg"><img src="habitecho-light.svg" width="410" alt="HabitEcho: daily habits, with 365-day heatmaps and momentum scores"></picture></a>
+<a href="https://github.com/Kalpan2007/Space_Pulse_Mobile_App_React_Native_Expo"><picture><source media="(prefers-color-scheme: dark)" srcset="spacepulse-dark.svg"><img src="spacepulse-light.svg" width="410" alt="SpacePulse: space news on your phone, where saved articles open offline"></picture></a>
+</p>
 
-### DevDiff - PR Risk Intelligence
+- **Resume Agent:** LLM tool-calling with Groq, schema checks, prompt-injection defence and 213 passing tests. [Code](https://github.com/Kalpan2007/Zelosify_Assignment)
+- **Fraud Check:** a scikit-learn model behind FastAPI that gives plain-English reasons for every score. [Code](https://github.com/Kalpan2007/Banao_Tech_Assessment)
+- **FinAIlytics:** Gemini receipt scanning, CSV import and scheduled email reports. [Live](https://finailytics.netlify.app/), [code](https://github.com/Kalpan2007/FinAIlytics)
+- **NyayaSankalan:** I led the backend for Team Garuda, with 23 PostgreSQL tables and 60+ REST APIs. [Demo](https://youtu.be/QFKmyBJX93Y), [code](https://github.com/daxp472/CMS)
+- **HabitEcho:** web and mobile apps on one API, in Next.js, Expo, PostgreSQL and Prisma. [Live](https://habitecho.vercel.app/), [code](https://github.com/Kalpan2007/HabitEcho)
+- **SpacePulse:** search, filters and saved articles in React Native, Expo and Zustand. [Code](https://github.com/Kalpan2007/Space_Pulse_Mobile_App_React_Native_Expo)
 
-<img src="https://img.shields.io/badge/AI-Groq_LLM-purple?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Production-38BDF8?style=flat-square" />
+## Achievements
 
-> Real-time PR risk analysis with ML scoring + LLM review
+<picture><source media="(prefers-color-scheme: dark)" srcset="achievements-dark.svg"><img src="achievements-light.svg" width="100%" alt="A podium: winner of the FinIdeas track at Hack The Tank 3.0, 9th rank at the OceanLab x CHARUSAT Hackathon, and a 9.7 CGPA"></picture>
 
-- **20-rule static analysis engine** with custom Random Forest scorer (15 engineered features)
-- **Groq LLM integration** for control-flow and edge-case analysis
-- WebSocket streaming, GitHub PR ingestion, analytics dashboards
+See the [winner's certificate](https://res.cloudinary.com/dxdrzit6x/image/upload/v1775913898/HTT_WINNER_CERTIFICATTE_page-0001_puh4y9.jpg) and the [OceanLab x CHARUSAT post](https://www.linkedin.com/posts/3kz_hackathon-buildinpublic-opentowork-ugcPost-7446512054150131712-ifpl/).
 
-<div>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-</div>
-
-<br/>
-
-<a href="https://github.com/Kalpan2007/DevDiff">
-<img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### NyayaSankalan - AI Judicial CMS
-
-<img src="https://img.shields.io/badge/Status-Winner-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/AI_Powered-Yes-blue?style=flat-square" />
-
-> AI-powered police to court digital case lifecycle
-
-- **5+ AI Features** | OCR + NER + RAG Chatbot | 60+ APIs | 23 DB Tables
-- Multi-role RBAC (Police to Judge), Semantic Search
-- Digital FIR to Court Workflow Automation
-
-<div>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-</div>
-
-<br/>
-
-<a href="https://github.com/Kalpan2007/-NyayaSankalan---CMS">
-<img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### HabitEcho - Behavioral Analytics SaaS
-
-<img src="https://img.shields.io/badge/Status-Live-00C853?style=flat-square" />
-<img src="https://img.shields.io/badge/SaaS-Production-green?style=flat-square" />
-
-> Predictive analytics with streak intelligence & trend detection
-
-- **100ms API latency** with JWT auth, RBAC, query optimization
-- Predictive scoring, momentum analysis, normalized SQL schemas
-- Real-time Sync + SSR Hydration + Offline-First
-
-<div>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-</div>
-
-<br/>
-
-<a href="https://github.com/Kalpan2007/HabitEcho">
-<img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://habitecho.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### SpacePulse - Mobile News App
-
-<img src="https://img.shields.io/badge/Status-Live-7C3AED?style=flat-square" />
-<img src="https://img.shields.io/badge/Cross_Platform-Yes-purple?style=flat-square" />
-
-> Real-time space news with offline-first architecture
-
-- **60 FPS optimized** rendering with lazy loading + caching
-- AsyncStorage offline-first, Zustand state management
-- Glassmorphism UI, Smart Search + Filters
-
-<div>
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=expo&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Zustand-FF6B6B?style=flat-square&logo=zustand&logoColor=white" />
-</div>
-
-<br/>
-
-<a href="https://github.com/Kalpan2007/Space_Pulse_Mobile_App_React_Native_Expo">
-<img src="https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
+<h3 align="center">Have a role or an idea in mind? Let's talk.</h3>
+<p align="center"><a href="mailto:kalpankaneriya@gmail.com">kalpankaneriya@gmail.com</a></p>
